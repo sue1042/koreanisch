@@ -1,9 +1,2065 @@
 <!doctype html>
 <html lang="de-CH">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Kostenloser Koreanisch-Einstufungstest mit 50 Fragen von A1 bis C1."><title>Koreanisch Einstufungstest</title><link rel="stylesheet" href="style.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Kostenloser Koreanisch-Einstufungstest mit 200 Aufgaben von A1 bis C1 – 50 zufällige Fragen pro Test."><title>Koreanisch Einstufungstest</title><style>
+:root{--ink:#153b55;--muted:#51697a;--blue:#28658c;--light:#e5f3fc;--line:#cfdee5;--ivory:#fcfaf4;--white:#fff;--green:#257456;--red:#a74443}*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.6}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #d19528;outline-offset:4px}.header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.65)}.nav{max-width:1050px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{text-decoration:none;color:var(--ink);display:flex;gap:12px;align-items:center;font-weight:800;line-height:1.2;letter-spacing:-.3px}.logo{background:#d4e9f8;width:45px;height:45px;border-radius:15px;display:grid;place-items:center;font-size:25px;font-weight:700}.brand-sub{display:block;font-size:13px;font-weight:500;color:var(--muted)}.nav-label{font-size:14px;color:var(--muted)}.container{max-width:1000px;margin:40px auto 60px;padding:0 24px;min-height:calc(100vh - 205px)}.hero{display:grid;grid-template-columns:1.25fr .75fr;border:1px solid var(--line);border-radius:32px;background:#e3f1fa;overflow:hidden;min-height:350px}.hero-copy{padding:48px 40px;align-self:center}.eyebrow{font-weight:700;color:var(--blue);font-size:14px;letter-spacing:.055em;text-transform:uppercase}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.12;letter-spacing:-.04em;margin-bottom:18px}h2{font-size:1.55rem;line-height:1.2;letter-spacing:-.02em}h3{font-size:1.06rem;margin-bottom:8px}.hero-copy p{color:#3c5c71;max-width:470px;margin-bottom:25px}.glyph-art{position:relative;min-height:315px;display:grid;place-items:center;background:radial-gradient(ellipse at center,#c9e6f8 0%,transparent 70%);overflow:hidden}.tiles{display:grid;grid-template-columns:repeat(2,86px);gap:12px;transform:rotate(-8deg);filter:drop-shadow(0 18px 20px #28577521)}.tile{width:86px;height:86px;display:grid;place-items:center;font-size:43px;border-radius:16px;font-weight:650;background:#fffaf0;border:1px solid #ffffff}.tile:nth-child(2),.tile:nth-child(3){background:#93c9e9;color:#113d5a}.tile:nth-child(2){transform:translateY(-12px)}.tile:nth-child(3){transform:translateY(6px)}.tile:nth-child(4){transform:translateY(-6px)}.primary,.secondary,.quiet{border:1px solid transparent;border-radius:12px;padding:12px 22px;font-weight:700;min-height:48px}.primary{background:#235d82;color:white;box-shadow:0 3px 0 #164561}.primary:hover{background:#194c6e}.primary:disabled{background:#d2e0e7;color:#647a86;box-shadow:none;cursor:not-allowed}.secondary{background:white;color:var(--ink);border-color:var(--line)}.secondary:hover,.quiet:hover{background:#eef7fa}.quiet{background:transparent;color:var(--muted)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}.metric,.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px}.metric strong{display:block;font-size:26px;line-height:1.25}.metric span{color:var(--muted);font-size:14px}.panel h2{margin-bottom:16px}.level-track{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.level-chip{background:#eaf4f8;border-radius:12px;padding:13px 10px;text-align:center}.level-chip b{display:block;font-size:21px}.level-chip small{color:var(--muted);font-size:13px}.note{font-size:14px;color:var(--muted);margin:18px 0 0}.lesson{max-width:760px;margin:auto}.test-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-weight:650;color:var(--muted);font-size:14px}.clock{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}.progress{height:9px;background:#dae6eb;border-radius:20px;overflow:hidden;margin-bottom:14px}.progress>div{height:100%;background:#4b9bc9;border-radius:20px;transition:width .2s}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:22px}.step{text-align:center;color:var(--muted);font-size:13px;padding:5px;border-radius:8px}.step.active{background:#d4eaf8;color:#184d70;font-weight:750}.step.done{color:#287653}.qpanel{background:white;padding:34px;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 30px #153b5508}.badge{display:inline-block;background:#e5f3fc;color:#245d82;font-size:14px;font-weight:700;border-radius:8px;padding:4px 10px;margin-bottom:17px}.prompt{font-size:1.22rem;line-height:1.4;margin-bottom:15px;font-weight:650}.sentence{background:#f2f8fc;padding:20px;border-radius:13px;font-size:clamp(1.2rem,4vw,1.7rem);line-height:1.55;font-weight:650;margin-bottom:22px;overflow-wrap:anywhere}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:13px;text-align:left;background:white;color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px 15px;min-height:55px;width:100%;transition:background .12s,border .12s;font-size:1.05rem}.option:hover{background:#f1f8fc;border-color:#82b6d5}.option.selected{border-color:#307eaa;background:#e7f4fc;box-shadow:0 0 0 1px #307eaa}.letter{display:grid;place-items:center;border:1px solid #c9dce7;background:#f8fbfd;border-radius:8px;width:32px;height:32px;color:#4a6b82;flex:none;font-size:14px;font-weight:700}.selected .letter{color:white;background:#28658c;border-color:#28658c}.option.unknown{font-size:.95rem;color:var(--muted)}.controls{display:flex;justify-content:space-between;gap:10px;margin-top:24px}.result-hero{background:#dceef9;border:1px solid #c3dce8;border-radius:26px;padding:32px;text-align:center;margin-bottom:20px}.result-hero h1{margin:10px 0}.result-hero .level-result{font-size:clamp(2rem,6vw,4rem);font-weight:850;letter-spacing:-.04em;line-height:1.1}.result-hero p{margin:12px auto 0;color:var(--muted);max-width:650px}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.bar-row{display:grid;grid-template-columns:36px 1fr 70px;align-items:center;gap:12px;margin:15px 0}.bar-row b{font-size:16px}.bar{height:13px;background:#e7eef2;border-radius:20px;overflow:hidden}.bar>div{height:100%;background:#64a6d0;border-radius:20px}.bar-row span{text-align:right;font-size:14px;font-variant-numeric:tabular-nums}.topic-list{display:flex;flex-wrap:wrap;gap:8px}.topic{border-radius:9px;background:#f3f6f7;border:1px solid #e1e7e9;padding:6px 10px;font-size:14px}.review{margin-top:18px}.review>summary{cursor:pointer;font-weight:750;padding:6px 0}.review-item{border-top:1px solid var(--line);padding:18px 0}.review-item:last-child{padding-bottom:0}.review-item p{margin:5px 0;font-size:15px}.review-item .good{color:var(--green);font-weight:650}.review-item .bad{color:var(--red);font-weight:650}.review-sentence{font-size:18px!important;font-weight:650}.actions{display:flex;gap:10px;margin-top:20px;justify-content:center;flex-wrap:wrap}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.filters button{font-size:14px;padding:7px 12px;min-height:38px}.filters .active{background:#dceef9;border-color:#84b8d7}.muted{color:var(--muted)}footer{padding:20px 24px;max-width:1050px;margin:auto;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px}@media(max-width:650px){.nav{padding:12px 16px}.nav-label{display:none}.container{margin:22px auto 35px;padding:0 14px}.hero{grid-template-columns:1fr;border-radius:23px}.hero-copy{padding:28px 24px 10px}.glyph-art{min-height:170px}.tiles{grid-template-columns:repeat(2,60px);gap:9px}.tile{width:60px;height:60px;font-size:30px}.metrics{gap:7px;margin:14px 0}.metric{padding:15px 10px;border-radius:13px}.metric strong{font-size:21px}.metric span{font-size:13px}.panel{padding:19px;border-radius:17px}.level-track{gap:5px}.level-chip{padding:9px 3px}.level-chip b{font-size:18px}.level-chip small{font-size:11px}.qpanel{padding:20px 16px;border-radius:18px}.sentence{padding:15px}.controls .primary,.controls .secondary{padding:11px 15px}.result-grid{grid-template-columns:1fr}.result-hero{padding:24px 15px}footer{flex-direction:column;gap:4px}}@media print{header,footer,.actions,.filters{display:none}.container{max-width:none;margin:0;padding:0}.panel,.result-hero{break-inside:avoid}}
+.secondary:disabled{opacity:.45;cursor:not-allowed}.prompt:focus,.result-hero h1:focus{outline:none}
+
+</style></head>
 <body>
 <header class="header"><div class="nav"><a href="./" class="brand"><span class="logo" lang="ko">한</span><span>Koreanisch<span class="brand-sub">Einstufungstest</span></span></a><span class="nav-label">한국어 레벨 테스트</span></div></header>
 <main id="app" class="container"></main>
 <footer>한국어 · Koreanisch lernen <span>Selbsteinschätzung – kein offizieller Sprachtest</span></footer>
-<script src="questions.js"></script><script src="app.js"></script>
+<script>
+// Jede Zeile: Lernziel, Aufgabe, Satz, vier Optionen, Index der Lösung, Erklärung.
+const levels = ["A1","A2","B1","B2","C1"];
+const blocks = [
+[
+["Hangul","Welche Silbe liest man «na»?","",["마","나","다","가"],1,"ㄴ steht für n, ㅏ für a."],
+["Objektpartikel","Ergänze: Ich esse einen Apfel.","저는 사과(　) 먹어요.",["이","에","를","가"],2,"Nach einem Vokal steht die Objektpartikel 를."],
+["Subjektpartikel","Ergänze die Subjektpartikel.","책(　) 있어요.",["이","를","가","에"],0,"책 endet auf einen Konsonanten: 이 markiert das Subjekt."],
+["Höfliche Gegenwart","Welche höfliche Gegenwartsform gehört zu 가다?","",["갔어요","갈 거예요","가세요","가요"],3,"가다 wird in der 해요-Form zu 가요."],
+["Ortsangabe","Ergänze: Ich lerne in der Schule.","학교(　) 공부해요.",["에","에서","에게","부터"],1,"에서 kennzeichnet den Ort einer Handlung."],
+["Kopula","Ergänze: Ich bin Schüler/in.","저는 학생(　).",["이에요","예요","있어요","해요"],0,"Nach einem Konsonanten folgt 이에요."],
+["Verneinung","Wie sagt man: Ich trinke keinen Kaffee?","",["커피를 마셔요.","커피를 마셨어요.","커피를 안 마셔요.","커피를 마실 거예요."],2,"안 vor dem Verb verneint die Handlung."],
+["Zähleinheiten","Ergänze: drei Äpfel.","사과 세 (　)",["명","시","살","개"],3,"개 ist ein allgemeines Zählwort für Gegenstände."],
+["Sino-koreanische Zahlen","Wie schreibt man die Zahl 25 (sino-koreanisch)?","",["이십오","오십이","스물둘","이십삼"],0,"이십 = 20, 오 = 5."],
+["Fragewörter","Ergänze: Wo ist die Bibliothek?","도서관이 (　) 있어요?",["언제","누구","어디에","얼마"],2,"어디에 fragt nach dem Standort."]
+],
+[
+["Vergangenheit","Ergänze: Gestern habe ich einen Film gesehen.","어제 영화를 (　).",["봐요","봤어요","볼 거예요","보고 싶어요"],1,"보다 → 봤어요 ist die höfliche Vergangenheit."],
+["Zukunft","Ergänze: Morgen werde ich meine Freundin treffen.","내일 친구를 (　).",["만났어요","만나고 있어요","만날 거예요","만나 봤어요"],2,"-(으)ㄹ 거예요 drückt hier eine zukünftige Handlung aus."],
+["Wunsch","Ergänze: Ich möchte Koreanisch lernen.","한국어를 (　).",["배우고 싶어요","배워야 해요","배울 수 없어요","배웠어요"],0,"-고 싶다 drückt einen Wunsch aus."],
+["Fähigkeit","Ergänze: Ich kann schwimmen.","수영을 (　).",["해야 해요","하지 마세요","하고 싶어요","할 수 있어요"],3,"-(으)ㄹ 수 있다 bezeichnet eine Fähigkeit oder Möglichkeit."],
+["Gleichzeitigkeit","Ergänze: Ich höre gerade Musik.","지금 음악을 (　).",["듣지 않아요","듣고 있어요","들었어요","들을 거예요"],1,"-고 있다 bezeichnet eine laufende Handlung."],
+["Notwendigkeit","Ergänze: Ich muss früh aufstehen.","일찍 (　).",["일어나도 돼요","일어나지 마세요","일어나야 해요","일어났어요"],2,"-아/어야 하다 drückt eine Pflicht oder Notwendigkeit aus."],
+["Vergleich","Ergänze: Der Zug ist schneller als der Bus.","기차가 버스(　) 빨라요.",["보다","하고","까지","에서"],0,"보다 markiert den Vergleichsmassstab."],
+["Reihenfolge","Ergänze: Nach dem Abendessen lese ich ein Buch.","저녁을 먹은 (　) 책을 읽어요.",["동안","전에","때문에","후에"],3,"-(으)ㄴ 후에 bedeutet «nachdem»."],
+["Erlaubnis","Was bedeutet 여기 앉아도 돼요?","",["Ich muss hier sitzen.","Darf ich hier sitzen?","Ich sitze nie hier.","Ich sass hier."],1,"-아/어도 되다 fragt nach oder erteilt Erlaubnis."],
+["Honorativ","Welche Form passt höflich zum Subjekt 선생님?","선생님께서 교실에 (　).",["왔니","오냐","오셨어요","왔어"],2,"-시- ehrt das Subjekt: 오다 → 오셨어요."]
+],
+[
+["Bedingung","Ergänze: Wenn morgen die Sonne scheint, gehe ich spazieren.","내일 날씨가 좋(　) 산책할 거예요.",["지만","는데","거나","으면"],3,"-(으)면 drückt eine Bedingung aus."],
+["Begründung","Ergänze: Weil ich krank war, konnte ich nicht kommen.","아팠(　) 못 왔어요.",["기 때문에","더라도","으려고","는 대신에"],0,"-기 때문에 nennt einen Grund; die Vergangenheitsform ist 아팠기 때문에."],
+["Absicht","Ergänze: Ich gehe zum Markt, um Gemüse zu kaufen.","채소를 사(　) 시장에 가요.",["거나","러","지만","면"],1,"-(으)러 가다 drückt den Zweck einer Bewegung aus."],
+["Erfahrung","Ergänze: Ich war schon einmal in Korea.","한국에 가 본 (　) 있어요.",["수","편","적이","중"],2,"-(으)ㄴ 적이 있다 drückt eine Erfahrung aus."],
+["Attributivform","Welche Form bedeutet «das Buch, das ich gestern gelesen habe»?","어제 (　) 책",["읽을","읽는","읽고","읽은"],3,"Bei Handlungsverben bezeichnet -(으)ㄴ eine abgeschlossene Handlung als Attribut."],
+["Indirekte Frage","Ergänze: Ich weiss nicht, wann der Zug abfährt.","기차가 언제 출발하(　) 몰라요.",["는지","다고","려고","지만"],0,"-는지 leitet eine indirekte Frage ein."],
+["Gewohnheit / Tendenz","Ergänze: Ich neige dazu, früh schlafen zu gehen.","저는 일찍 자는 (　)이에요.",["중","편","적","덕분"],1,"-는 편이다 beschreibt eine allgemeine Tendenz."],
+["Gegensatz","Ergänze: Obwohl es teuer ist, möchte ich es kaufen.","비싸(　) 사고 싶어요.",["서","려고","지만","느라고"],2,"-지만 verbindet zwei gegensätzliche Aussagen."],
+["Veränderung","Ergänze: Es wird allmählich wärmer.","날씨가 점점 따뜻해(　).",[" 봐요"," 주세요","도 돼요","져요"],3,"-아/어지다 beschreibt eine Zustandsveränderung: 따뜻해져요."],
+["Beginn einer neuen Gewohnheit","Ergänze: Seit dem Umzug habe ich angefangen, regelmässig Sport zu treiben.","이사한 뒤부터 규칙적으로 운동하(　).",["게 됐어요","고 싶어요","지 마세요","면 안 돼요"],0,"-게 되다 beschreibt eine entstandene Situation oder Veränderung."]
+],
+[
+["Indirekte Aussage","Ergänze: Min-su hat gesagt, dass er morgen kommt.","민수가 내일 온(　) 했어요.",["냐고","자고","다고","으라고"],2,"Bei einer indirekten Aussage steht hier -ㄴ다고: 온다고."],
+["Indirekte Aufforderung","Ergänze: Die Lehrerin hat gesagt, wir sollen leise sein.","선생님이 조용히 하(　) 했어요.",["자고","라고","냐고","다고"],1,"-(으)라고 하다 gibt eine Aufforderung wieder."],
+["Unbeabsichtigte Folge","Ergänze: Weil ich mit der Arbeit beschäftigt war, konnte ich nicht anrufen.","일하(　) 전화를 못 했어요.",["더라도","도록","듯이","느라고"],3,"-느라고 erklärt häufig eine negative Folge einer zeitaufwendigen Handlung desselben Subjekts."],
+["Vermutung","Ergänze: Es scheint, dass es regnet (ich sehe nasse Schirme).","비가 오나 (　).",["봐요","말아요","돼요","싶어요"],0,"-나 보다 drückt eine Vermutung aufgrund von Anzeichen aus."],
+["Konzession","Ergänze: Selbst wenn es teuer ist, werde ich es kaufen.","비싸(　) 살 거예요.",["느라고","더라도","려고","는 바람에"],1,"-더라도 bedeutet «selbst wenn»."],
+["Bedauern / Rückblick","Ergänze: Hätte ich doch früher angefangen!","좀 더 일찍 시작할 (　) 그랬어요.",["수","때","걸","동안"],2,"-(으)ㄹ걸 그랬다 drückt Bedauern über eine vergangene Entscheidung aus."],
+["Eigene Beobachtung","Welche Endung vermittelt ausdrücklich eine selbst gemachte Beobachtung? «Das Restaurant war wirklich gut.»","그 식당 음식이 정말 맛있(　).",["을까요","어야 해요","으면 좋겠어요","더라고요"],3,"-더라고요 berichtet von einer selbst erfahrenen oder beobachteten Tatsache."],
+["Unverhofftes Ergebnis","Ergänze: Beim Lesen bin ich irgendwann eingeschlafen.","책을 읽(　) 잠이 들었어요.",["다가","자마자","더라도","려고"],0,"-다가 zeigt, dass eine laufende Handlung unterbrochen wird oder in eine andere übergeht."],
+["Zweck / Zielzustand","Ergänze: Sprich bitte laut, damit alle dich hören können.","모두 들을 수 있(　) 크게 말해 주세요.",["느라고","도록","더라도","든지"],1,"-도록 drückt hier den angestrebten Zustand aus."],
+["Rückblickende Begründung","Ergänze: Dank deiner Hilfe konnte ich die Arbeit beenden.","도와준 (　) 일을 끝낼 수 있었어요.",["탓에","바람에","덕분에","대신에"],2,"덕분에 kennzeichnet eine positiv bewertete Ursache."]
+],
+[
+["Formelle Folgerung","Ergänze: In Anbetracht der ernsten Lage ist eine rasche Entscheidung nötig.","상황이 심각한 (　), 신속한 결정이 필요하다.",["만큼","척","채","김에"],0,"-(으)ㄴ 만큼 leitet eine Schlussfolgerung aus einem gegebenen Sachverhalt ab."],
+["Unvermeidbarkeit","Ergänze: Da kein anderer Weg bleibt, müssen wir den Plan ändern.","다른 방법이 없으니 계획을 바꿀 (　) 없다.",["줄","뿐","수밖에","리"],2,"-(으)ㄹ 수밖에 없다 bedeutet, dass keine andere Möglichkeit bleibt."],
+["Nachdrückliche Voraussetzung","Ergänze: Erst wenn man die Ursache kennt, kann man das Problem lösen.","원인을 알고(　) 문제를 해결할 수 있다.",["서도","서야","서는 안","자마자"],1,"-고서야 betont, dass etwas erst nach Erfüllung einer Voraussetzung möglich ist."],
+["Kritische Feststellung","Ergänze: Er entschuldigt sich nicht, im Gegenteil, er beschuldigt mich.","사과하기는(　) 오히려 나를 탓한다.",["마련이고","십상이고","나름이고","커녕"],3,"-기는커녕 bedeutet «geschweige denn / im Gegenteil»."],
+["Ständige Wiederholung","Ergänze: Wenn er nur zu Hause ankommt, schaut er sofort aufs Handy (jedes Mal).","집에 도착하기(　) 바로 휴대 전화를 본다.",["만 하면","는커녕","에 앞서","에 따라"],0,"-기만 하면 hebt eine wiederkehrende Bedingung hervor."],
+["Formelle Einschränkung","Ergänze: Ungeachtet des Geschlechts kann jeder teilnehmen.","성별에 (　) 누구나 참여할 수 있다.",["비해","따라","관계없이","한해"],2,"-에 관계없이 bedeutet «unabhängig von»."],
+["Vorbeugung","Ergänze: Ich habe mich beeilt, aus Sorge, zu spät zu kommen.","늦을(　) 서둘렀다.",["테니까","까 봐","뿐더러","지언정"],1,"-(으)ㄹ까 봐 bezeichnet die Sorge vor einer möglichen Entwicklung."],
+["Formeller Gegensatz","Ergänze: Die Nachfrage nimmt zu, wohingegen das Angebot abnimmt.","수요가 증가하는 (　) 공급은 감소하고 있다.",["김에","대로","바람에","반면에"],3,"-는 반면에 stellt zwei gegensätzliche Sachverhalte gegenüber."],
+["Idiomatische Bedeutung","Welche Bedeutung hat 발이 넓다 in Bezug auf eine Person?","그 사람은 발이 넓어요.",["Viele Kontakte haben","Sehr schnell laufen","Unentschlossen sein","Grosse Schuhe tragen"],0,"발이 넓다 bedeutet idiomatisch, viele Menschen zu kennen."],
+["Gegenläufige Folge","Ergänze: Je mehr ich darüber nachdenke, desto komplizierter erscheint es.","생각하면 생각할(　) 더 복잡하게 느껴진다.",["뿐","대로","수록","지라도"],2,"-(으)ㄹ수록 drückt eine proportionale Veränderung aus."]
+]
+];
+const additionalBlocks = [
+ [
+  [
+   "Hangul",
+   "Welche Silbe beginnt mit ㅁ?",
+   "",
+   [
+    "마",
+    "나",
+    "다",
+    "라"
+   ],
+   0,
+   "ㅁ ist der Anfangskonsonant m."
+  ],
+  [
+   "Hangul",
+   "Welche Silbe enthält den Vokal ㅜ?",
+   "",
+   [
+    "구",
+    "가",
+    "기",
+    "고"
+   ],
+   0,
+   "ㅜ entspricht u."
+  ],
+  [
+   "Wortschatz – Familie",
+   "Was bedeutet 어머니?",
+   "",
+   [
+    "Mutter",
+    "Vater",
+    "Bruder",
+    "Tochter"
+   ],
+   0,
+   "어머니 bedeutet Mutter."
+  ],
+  [
+   "Wortschatz – Schule",
+   "Was bedeutet 연필?",
+   "",
+   [
+    "Bleistift",
+    "Buch",
+    "Tasche",
+    "Tisch"
+   ],
+   0,
+   "연필 bedeutet Bleistift."
+  ],
+  [
+   "Wortschatz – Essen",
+   "Wie sagt man Wasser?",
+   "",
+   [
+    "물",
+    "밥",
+    "빵",
+    "차"
+   ],
+   0,
+   "물 bedeutet Wasser."
+  ],
+  [
+   "Wortschatz – Zeit",
+   "Welches Wort bedeutet heute?",
+   "",
+   [
+    "오늘",
+    "어제",
+    "내일",
+    "지금"
+   ],
+   0,
+   "오늘 bezeichnet den heutigen Tag."
+  ],
+  [
+   "Wortschatz – Alltag",
+   "Welches Wort bedeutet schlafen?",
+   "",
+   [
+    "자다",
+    "가다",
+    "사다",
+    "보다"
+   ],
+   0,
+   "자다 bedeutet schlafen."
+  ],
+  [
+   "Themapartikel",
+   "Ergänze: Ich bin Mina.",
+   "저(　) 미나예요.",
+   [
+    "는",
+    "은",
+    "을",
+    "에서"
+   ],
+   0,
+   "Nach dem Vokal von 저 steht 는."
+  ],
+  [
+   "Objektpartikel",
+   "Ergänze: Ich lese ein Buch.",
+   "저는 책(　) 읽어요.",
+   [
+    "을",
+    "를",
+    "가",
+    "에"
+   ],
+   0,
+   "Nach dem Endkonsonanten von 책 steht 을."
+  ],
+  [
+   "Subjektpartikel",
+   "Ergänze: Ein Hund ist da.",
+   "강아지(　) 있어요.",
+   [
+    "가",
+    "이",
+    "를",
+    "에서"
+   ],
+   0,
+   "Nach einem Vokal steht die Subjektpartikel 가."
+  ],
+  [
+   "Ortsangabe",
+   "Ergänze: Ich gehe zur Schule.",
+   "학교(　) 가요.",
+   [
+    "에",
+    "에서",
+    "를",
+    "부터"
+   ],
+   0,
+   "에 markiert hier das Ziel der Bewegung."
+  ],
+  [
+   "Kopula",
+   "Ergänze: Das ist ein Apfel.",
+   "이것은 사과(　).",
+   [
+    "예요",
+    "이에요",
+    "있어요",
+    "해요"
+   ],
+   0,
+   "Nach dem Vokal steht 예요."
+  ],
+  [
+   "Höfliche Gegenwart",
+   "Welche höfliche Gegenwartsform gehört zu 먹다?",
+   "",
+   [
+    "먹어요",
+    "먹었어요",
+    "먹을 거예요",
+    "먹고 있어요"
+   ],
+   0,
+   "먹다 wird zu 먹어요."
+  ],
+  [
+   "Höfliche Gegenwart",
+   "Welche höfliche Gegenwartsform gehört zu 마시다?",
+   "",
+   [
+    "마셔요",
+    "마셨어요",
+    "마실 거예요",
+    "마시고 있어요"
+   ],
+   0,
+   "마시다 wird zu 마셔요."
+  ],
+  [
+   "Höfliche Gegenwart",
+   "Welche höfliche Gegenwartsform gehört zu 공부하다?",
+   "",
+   [
+    "공부해요",
+    "공부했어요",
+    "공부할 거예요",
+    "공부하고 있어요"
+   ],
+   0,
+   "하다 wird in der höflichen Gegenwart zu 해요."
+  ],
+  [
+   "Verneinung",
+   "Wie sagt man: Ich gehe nicht?",
+   "",
+   [
+    "안 가요.",
+    "안 갔어요.",
+    "갈 거예요.",
+    "가고 있어요."
+   ],
+   0,
+   "안 가요 ist die Verneinung in der Gegenwart."
+  ],
+  [
+   "Existenz",
+   "Ergänze: Ich habe keinen Regenschirm.",
+   "우산이 (　).",
+   [
+    "없어요",
+    "있어요",
+    "가요",
+    "먹어요"
+   ],
+   0,
+   "없어요 bezeichnet das Nichtvorhandensein."
+  ],
+  [
+   "Fragewörter",
+   "Welches Fragewort bedeutet wer?",
+   "",
+   [
+    "누구",
+    "어디",
+    "언제",
+    "얼마"
+   ],
+   0,
+   "누구 fragt nach einer Person."
+  ],
+  [
+   "Fragewörter",
+   "Ergänze: Wann gehst du?",
+   "(　) 가요?",
+   [
+    "언제",
+    "어디서",
+    "누구",
+    "무엇"
+   ],
+   0,
+   "언제 fragt nach dem Zeitpunkt."
+  ],
+  [
+   "Zahlen – einheimisch",
+   "Wie sagt man fünf (rein koreanisch)?",
+   "",
+   [
+    "다섯",
+    "넷",
+    "여섯",
+    "일곱"
+   ],
+   0,
+   "다섯 ist die rein koreanische Zahl fünf."
+  ],
+  [
+   "Zahlen – sino-koreanisch",
+   "Welche Zahl ist 삼십?",
+   "",
+   [
+    "30",
+    "13",
+    "3",
+    "33"
+   ],
+   0,
+   "삼 bedeutet drei und 십 zehn; 삼십 ist 30."
+  ],
+  [
+   "Zähleinheiten",
+   "Ergänze: zwei Personen.",
+   "두 (　)",
+   [
+    "명",
+    "개",
+    "권",
+    "잔"
+   ],
+   0,
+   "명 zählt Personen."
+  ],
+  [
+   "Zähleinheiten",
+   "Ergänze: drei Bücher.",
+   "책 세 (　)",
+   [
+    "권",
+    "명",
+    "살",
+    "시"
+   ],
+   0,
+   "권 ist das Zählwort für Bücher."
+  ],
+  [
+   "Uhrzeit",
+   "Was bedeutet 두 시?",
+   "",
+   [
+    "zwei Uhr",
+    "zwei Minuten",
+    "zwölf Uhr",
+    "zwei Tage"
+   ],
+   0,
+   "Für Stunden werden einheimische koreanische Zahlen verwendet."
+  ],
+  [
+   "Begrüssung",
+   "Was sagt man bei einer höflichen Begrüssung?",
+   "",
+   [
+    "안녕하세요.",
+    "감사합니다.",
+    "죄송합니다.",
+    "안녕히 주무세요."
+   ],
+   0,
+   "안녕하세요 ist eine höfliche Begrüssung."
+  ],
+  [
+   "Höfliche Bitte",
+   "Wie bittet man höflich um Wasser?",
+   "",
+   [
+    "물 주세요.",
+    "물을 마셔요.",
+    "물이 없어요.",
+    "물 있어요?"
+   ],
+   0,
+   "주세요 ist eine Bitte, etwas zu geben."
+  ],
+  [
+   "Demonstrativ",
+   "Wie sagt man dieses Buch (nahe bei mir)?",
+   "",
+   [
+    "이 책",
+    "그 책",
+    "저 책",
+    "어느 책"
+   ],
+   0,
+   "이 bezeichnet etwas in der Nähe der sprechenden Person."
+  ],
+  [
+   "Verbindung",
+   "Ergänze: Brot und Milch.",
+   "빵(　) 우유",
+   [
+    "하고",
+    "에서",
+    "보다",
+    "까지"
+   ],
+   0,
+   "하고 verbindet Nomen."
+  ],
+  [
+   "Leseverstehen",
+   "Wo lernt Min-su?",
+   "민수는 학교에서 공부해요.",
+   [
+    "In der Schule",
+    "Zu Hause",
+    "Im Park",
+    "Im Laden"
+   ],
+   0,
+   "학교에서 bezeichnet den Ort der Handlung."
+  ],
+  [
+   "Leseverstehen",
+   "Was trinkt Mina?",
+   "미나는 아침에 우유를 마셔요.",
+   [
+    "Milch",
+    "Wasser",
+    "Kaffee",
+    "Tee"
+   ],
+   0,
+   "우유 bedeutet Milch."
+  ]
+ ],
+ [
+  [
+   "Vergangenheit",
+   "Ergänze: Gestern habe ich Brot gegessen.",
+   "어제 빵을 (　).",
+   [
+    "먹었어요",
+    "먹어요",
+    "먹을 거예요",
+    "먹고 싶어요"
+   ],
+   0,
+   "먹다 hat die höfliche Vergangenheitsform 먹었어요."
+  ],
+  [
+   "Zukunft",
+   "Ergänze: Nächste Woche werde ich reisen.",
+   "다음 주에 여행(　).",
+   [
+    "할 거예요",
+    "했어요",
+    "하고 있어요",
+    "하지 않았어요"
+   ],
+   0,
+   "-(으)ㄹ 거예요 bezeichnet hier eine geplante Handlung."
+  ],
+  [
+   "Wunsch",
+   "Ergänze: Ich möchte Musik hören.",
+   "음악을 (　).",
+   [
+    "듣고 싶어요",
+    "들어야 해요",
+    "들었어요",
+    "듣지 않아요"
+   ],
+   0,
+   "-고 싶다 bezeichnet einen Wunsch."
+  ],
+  [
+   "Fähigkeit",
+   "Ergänze: Ich kann kein Fahrrad fahren.",
+   "자전거를 (　).",
+   [
+    "탈 수 없어요",
+    "타고 싶어요",
+    "타야 해요",
+    "탔어요"
+   ],
+   0,
+   "-(으)ㄹ 수 없다 bezeichnet fehlende Fähigkeit."
+  ],
+  [
+   "Gleichzeitigkeit",
+   "Ergänze: Ich lese gerade.",
+   "지금 책을 (　).",
+   [
+    "읽고 있어요",
+    "읽었어요",
+    "읽을 거예요",
+    "읽지 않아요"
+   ],
+   0,
+   "-고 있다 beschreibt einen laufenden Vorgang."
+  ],
+  [
+   "Notwendigkeit",
+   "Ergänze: Ich muss Hausaufgaben machen.",
+   "숙제를 (　).",
+   [
+    "해야 해요",
+    "해도 돼요",
+    "하지 마세요",
+    "했어요"
+   ],
+   0,
+   "-아/어야 하다 drückt eine Notwendigkeit aus."
+  ],
+  [
+   "Verbot",
+   "Ergänze: Bitte machen Sie hier keine Fotos.",
+   "여기서 사진을 (　).",
+   [
+    "찍지 마세요",
+    "찍어 주세요",
+    "찍었어요",
+    "찍고 싶어요"
+   ],
+   0,
+   "-지 마세요 ist eine höfliche negative Aufforderung."
+  ],
+  [
+   "Erlaubnis",
+   "Ergänze: Darf ich das Fenster öffnen?",
+   "창문을 (　)?",
+   [
+    "열어도 돼요",
+    "열어야 해요",
+    "열 수 없어요",
+    "열었어요"
+   ],
+   0,
+   "-아/어도 되다 fragt nach Erlaubnis."
+  ],
+  [
+   "Vergleich",
+   "Ergänze: Das Fahrrad ist billiger als das Auto.",
+   "자전거가 자동차(　) 싸요.",
+   [
+    "보다",
+    "까지",
+    "에서",
+    "하고"
+   ],
+   0,
+   "보다 kennzeichnet den Vergleichsmassstab."
+  ],
+  [
+   "Superlativ",
+   "Ergänze: Welches Essen schmeckt am besten?",
+   "어떤 음식이 (　) 맛있어요?",
+   [
+    "가장",
+    "자주",
+    "아직",
+    "다시"
+   ],
+   0,
+   "가장 bedeutet am meisten und bildet hier den Superlativ."
+  ],
+  [
+   "Reihenfolge",
+   "Ergänze: Vor dem Schlafengehen putze ich mir die Zähne.",
+   "자기 (　) 이를 닦아요.",
+   [
+    "전에",
+    "후에",
+    "대신에",
+    "때문에"
+   ],
+   0,
+   "-기 전에 bedeutet bevor."
+  ],
+  [
+   "Reihenfolge",
+   "Ergänze: Nach der Schule treffe ich Freunde.",
+   "학교가 끝난 (　) 친구를 만나요.",
+   [
+    "후에",
+    "전에",
+    "동안",
+    "까지"
+   ],
+   0,
+   "-(으)ㄴ 후에 bedeutet nachdem."
+  ],
+  [
+   "Zeitspanne",
+   "Ergänze: Ich habe zwei Stunden gelernt.",
+   "두 시간 (　) 공부했어요.",
+   [
+    "동안",
+    "부터",
+    "마다",
+    "보다"
+   ],
+   0,
+   "동안 bezeichnet die Dauer."
+  ],
+  [
+   "Häufigkeit",
+   "Ergänze: Ich lerne jeden Tag Koreanisch.",
+   "(　) 한국어를 공부해요.",
+   [
+    "매일",
+    "어제",
+    "내일",
+    "지금까지"
+   ],
+   0,
+   "매일 bedeutet jeden Tag."
+  ],
+  [
+   "Aufzählung",
+   "Ergänze: Ich kaufe Brot oder Reis.",
+   "빵(　) 밥을 사요.",
+   [
+    "이나",
+    "보다",
+    "에서",
+    "까지"
+   ],
+   0,
+   "Nomen auf Konsonant erhalten 이나 für oder."
+  ],
+  [
+   "Verbindung von Handlungen",
+   "Ergänze: Ich esse und trinke Wasser.",
+   "밥을 먹(　) 물을 마셔요.",
+   [
+    "고",
+    "지만",
+    "거나",
+    "으면"
+   ],
+   0,
+   "-고 verbindet zwei Handlungen."
+  ],
+  [
+   "Begründung",
+   "Ergänze: Weil ich müde bin, schlafe ich früh.",
+   "피곤해(　) 일찍 자요.",
+   [
+    "서",
+    "도",
+    "야",
+    "요"
+   ],
+   0,
+   "-아/어서 drückt hier einen Grund aus."
+  ],
+  [
+   "Vorschlag",
+   "Wie sagt man: Wollen wir zusammen essen?",
+   "",
+   [
+    "같이 먹을까요?",
+    "같이 먹었어요.",
+    "같이 먹지 마세요.",
+    "같이 먹어야 해요."
+   ],
+   0,
+   "-(으)ㄹ까요 dient hier als Vorschlag."
+  ],
+  [
+   "Höfliche Bitte",
+   "Ergänze: Bitte zeigen Sie mir die Karte.",
+   "지도를 (　).",
+   [
+    "보여 주세요",
+    "보여 줬어요",
+    "보여 주지 마세요",
+    "보고 싶어요"
+   ],
+   0,
+   "-아/어 주세요 drückt eine Bitte aus."
+  ],
+  [
+   "Richtung",
+   "Ergänze: Gehen Sie nach rechts.",
+   "오른쪽(　) 가세요.",
+   [
+    "으로",
+    "에서",
+    "보다",
+    "부터"
+   ],
+   0,
+   "-(으)로 bezeichnet hier die Richtung."
+  ],
+  [
+   "Mittel",
+   "Ergänze: Ich fahre mit dem Bus zur Schule.",
+   "버스(　) 학교에 가요.",
+   [
+    "로",
+    "를",
+    "에",
+    "보다"
+   ],
+   0,
+   "-(으)로 bezeichnet hier das Verkehrsmittel."
+  ],
+  [
+   "Empfänger",
+   "Ergänze: Ich gebe dem Freund ein Geschenk.",
+   "친구(　) 선물을 줘요.",
+   [
+    "에게",
+    "에서",
+    "보다",
+    "부터"
+   ],
+   0,
+   "에게 kennzeichnet den Empfänger."
+  ],
+  [
+   "Honorativ",
+   "Welche Form passt zu 할머니께서 주무세요?",
+   "",
+   [
+    "Die Grossmutter schläft.",
+    "Die Grossmutter isst.",
+    "Die Grossmutter kommt.",
+    "Die Grossmutter liest."
+   ],
+   0,
+   "주무시다 ist die ehrerbietige Form von 자다."
+  ],
+  [
+   "Unregelmässige Verben",
+   "Welche höfliche Gegenwartsform gehört zu 듣다?",
+   "",
+   [
+    "들어요",
+    "듣어요",
+    "듣아요",
+    "들아요"
+   ],
+   0,
+   "Bei 듣다 wird ㄷ vor dem Vokal zu ㄹ."
+  ],
+  [
+   "Unregelmässige Adjektive",
+   "Welche höfliche Gegenwartsform gehört zu 춥다?",
+   "",
+   [
+    "추워요",
+    "춥어요",
+    "춥아요",
+    "추어요"
+   ],
+   0,
+   "Bei 춥다 wird ㅂ zu 우 und verbindet sich zu 워요."
+  ],
+  [
+   "Wortschatz – Einkauf",
+   "Was bedeutet 이거 얼마예요?",
+   "",
+   [
+    "Wie viel kostet das?",
+    "Wo ist das?",
+    "Wann öffnet es?",
+    "Was ist das?"
+   ],
+   0,
+   "얼마예요 fragt hier nach dem Preis."
+  ],
+  [
+   "Wortschatz – Verkehr",
+   "Was bedeutet 갈아타다?",
+   "",
+   [
+    "umsteigen",
+    "aussteigen",
+    "laufen",
+    "warten"
+   ],
+   0,
+   "갈아타다 bezeichnet den Wechsel eines Verkehrsmittels."
+  ],
+  [
+   "Leseverstehen",
+   "Was macht Ji-su morgen?",
+   "지수는 내일 친구와 영화를 볼 거예요.",
+   [
+    "Sie sieht einen Film.",
+    "Sie lernt.",
+    "Sie arbeitet.",
+    "Sie reist."
+   ],
+   0,
+   "볼 거예요 ist eine zukünftige Handlung."
+  ],
+  [
+   "Leseverstehen",
+   "Warum bleibt Min-su zu Hause?",
+   "민수는 감기에 걸려서 집에 있어요.",
+   [
+    "Er ist erkältet.",
+    "Er hat Ferien.",
+    "Er wartet auf einen Bus.",
+    "Er hat Hunger."
+   ],
+   0,
+   "감기에 걸리다 bedeutet sich erkälten."
+  ],
+  [
+   "Leseverstehen",
+   "Wann öffnet der Laden?",
+   "가게는 오전 아홉 시에 문을 열어요.",
+   [
+    "Um 9 Uhr morgens",
+    "Um 9 Uhr abends",
+    "Um 8 Uhr morgens",
+    "Um 10 Uhr morgens"
+   ],
+   0,
+   "오전 아홉 시 ist neun Uhr am Vormittag."
+  ]
+ ],
+ [
+  [
+   "Bedingung",
+   "Ergänze: Wenn du Zeit hast, ruf mich an.",
+   "시간이 있(　) 전화해 줘.",
+   [
+    "으면",
+    "으려고",
+    "느라고",
+    "거나"
+   ],
+   0,
+   "-(으)면 bezeichnet eine Bedingung."
+  ],
+  [
+   "Begründung",
+   "Ergänze: Weil es regnete, blieb ich zu Hause.",
+   "비가 왔(　) 집에 있었어요.",
+   [
+    "기 때문에",
+    "더라도",
+    "는 동안",
+    "는 대신에"
+   ],
+   0,
+   "-기 때문에 begründet die Aussage."
+  ],
+  [
+   "Absicht",
+   "Ergänze: Ich will Geld sparen, um ein Auto zu kaufen.",
+   "차를 사(　) 돈을 모으고 있어요.",
+   [
+    "려고",
+    "느라고",
+    "더라도",
+    "지만"
+   ],
+   0,
+   "-(으)려고 bezeichnet eine Absicht."
+  ],
+  [
+   "Erfahrung",
+   "Ergänze: Ich habe noch nie Kimchi gegessen.",
+   "김치를 먹어 본 (　) 없어요.",
+   [
+    "적이",
+    "수는",
+    "편이",
+    "중이"
+   ],
+   0,
+   "-(으)ㄴ 적이 없다 verneint eine Erfahrung."
+  ],
+  [
+   "Ausprobieren",
+   "Ergänze: Probier bitte dieses Essen.",
+   "이 음식을 먹어 (　).",
+   [
+    "보세요",
+    "있어요",
+    "야 해요",
+    "싶어요"
+   ],
+   0,
+   "-아/어 보다 bezeichnet das Ausprobieren."
+  ],
+  [
+   "Attributivform – Gegenwart",
+   "Ergänze: Das Kind, das gerade fernsieht.",
+   "지금 텔레비전을 (　) 아이",
+   [
+    "보는",
+    "본",
+    "볼",
+    "보고"
+   ],
+   0,
+   "-는 bezeichnet bei Verben eine gleichzeitige oder allgemeine Handlung."
+  ],
+  [
+   "Attributivform – Zukunft",
+   "Ergänze: Das Buch, das ich morgen lesen werde.",
+   "내일 (　) 책",
+   [
+    "읽을",
+    "읽은",
+    "읽는 중",
+    "읽어서"
+   ],
+   0,
+   "-(으)ㄹ kennzeichnet eine zukünftige Handlung im Attribut."
+  ],
+  [
+   "Attributivform – Adjektiv",
+   "Ergänze: ein warmes Zimmer.",
+   "(　) 방",
+   [
+    "따뜻한",
+    "따뜻하는",
+    "따뜻하고",
+    "따뜻하게"
+   ],
+   0,
+   "Adjektive erhalten im gegenwärtigen Attribut -(으)ㄴ."
+  ],
+  [
+   "Indirekte Frage",
+   "Ergänze: Ich weiss nicht, wo er wohnt.",
+   "그 사람이 어디에 사(　) 몰라요.",
+   [
+    "는지",
+    "다고",
+    "면서",
+    "려고"
+   ],
+   0,
+   "-는지 bildet hier eine eingebettete Frage."
+  ],
+  [
+   "Gleichzeitigkeit",
+   "Ergänze: Ich höre Musik, während ich koche.",
+   "요리하(　) 음악을 들어요.",
+   [
+    "면서",
+    "기 전에",
+    "더라도",
+    "느라고"
+   ],
+   0,
+   "-(으)면서 verbindet gleichzeitige Handlungen desselben Subjekts."
+  ],
+  [
+   "Sobald",
+   "Ergänze: Sobald ich nach Hause komme, dusche ich.",
+   "집에 오(　) 샤워할 거예요.",
+   [
+    "자마자",
+    "느라고",
+    "더라도",
+    "는 대신에"
+   ],
+   0,
+   "-자마자 bedeutet sobald."
+  ],
+  [
+   "Gegensatz",
+   "Ergänze: Obwohl das Zimmer klein ist, ist es gemütlich.",
+   "방이 작(　) 아늑해요.",
+   [
+    "지만",
+    "으려고",
+    "느라고",
+    "는 동안"
+   ],
+   0,
+   "-지만 stellt einen Gegensatz her."
+  ],
+  [
+   "Wahlmöglichkeiten",
+   "Ergänze: Am Wochenende lese ich oder sehe Filme.",
+   "주말에는 책을 읽(　) 영화를 봐요.",
+   [
+    "거나",
+    "으려고",
+    "자마자",
+    "느라고"
+   ],
+   0,
+   "-거나 bietet Alternativen."
+  ],
+  [
+   "Veränderung",
+   "Ergänze: Die Aussprache ist besser geworden.",
+   "발음이 좋아(　).",
+   [
+    "졌어요",
+    " 보세요",
+    "도 돼요",
+    " 주세요"
+   ],
+   0,
+   "-아/어지다 drückt eine Veränderung aus."
+  ],
+  [
+   "Ergebnis einer Veränderung",
+   "Ergänze: Ich habe nun gelernt, allein zu kochen.",
+   "혼자 요리할 수 있(　).",
+   [
+    "게 됐어요",
+    "고 싶어요",
+    "으면 안 돼요",
+    "지 마세요"
+   ],
+   0,
+   "-게 되다 bezeichnet eine neu entstandene Situation."
+  ],
+  [
+   "Plan / Entscheidung",
+   "Ergänze: Wir haben beschlossen, morgen zu fahren.",
+   "내일 가(　) 했어요.",
+   [
+    "기로",
+    "는 중이라고",
+    "느라고",
+    "기만"
+   ],
+   0,
+   "-기로 하다 bezeichnet eine Entscheidung."
+  ],
+  [
+   "Absicht",
+   "Ergänze: Morgen habe ich vor, zu Hause zu bleiben.",
+   "내일은 집에 있(　).",
+   [
+    "으려고 해요",
+    "었어요",
+    "으려고 갔어요",
+    "지 말았어요"
+   ],
+   0,
+   "-(으)려고 하다 drückt eine Absicht aus."
+  ],
+  [
+   "Vermutung",
+   "Ergänze: Es scheint, dass es morgen regnen wird.",
+   "내일 비가 (　) 것 같아요.",
+   [
+    "올",
+    "온",
+    "오고",
+    "와서"
+   ],
+   0,
+   "-(으)ㄹ 것 같다 bezeichnet eine Vermutung über die Zukunft."
+  ],
+  [
+   "Unmöglichkeit",
+   "Ergänze: Wegen eines Termins kann ich nicht hingehen.",
+   "약속이 있어서 (　).",
+   [
+    "못 가요",
+    "가고 있어요",
+    "갔어요",
+    "가지 마세요"
+   ],
+   0,
+   "못 verneint die Möglichkeit, etwas zu tun."
+  ],
+  [
+   "Unregelmässige Verben",
+   "Was ist die richtige Form von 돕다 in der Bitte um Hilfe?",
+   "저를 (　).",
+   [
+    "도와주세요",
+    "돕아주세요",
+    "도워주세요",
+    "돕어주세요"
+   ],
+   0,
+   "돕다 hat die unregelmässige Form 도와."
+  ],
+  [
+   "Indirekte Rede",
+   "Ergänze: Er sagt, dass er Schüler ist.",
+   "그 사람은 학생(　) 해요.",
+   [
+    "이라고",
+    "이냐고",
+    "이자고",
+    "이도록"
+   ],
+   0,
+   "Nomen mit Endkonsonant erhalten -(이)라고 in indirekten Aussagen."
+  ],
+  [
+   "Indirekte Rede",
+   "Ergänze: Sie hat gefragt, ob ich Zeit habe.",
+   "시간이 있(　) 물었어요.",
+   [
+    "느냐고",
+    "다고",
+    "자고",
+    "도록"
+   ],
+   0,
+   "-느냐고 gibt eine Frage indirekt wieder."
+  ],
+  [
+   "Begründung mit trotz",
+   "Ergänze: Obwohl ich müde bin, muss ich noch arbeiten.",
+   "피곤해(　) 일을 더 해야 해요.",
+   [
+    "도",
+    "서",
+    "야",
+    "요"
+   ],
+   0,
+   "-아/어도 bedeutet hier obwohl."
+  ],
+  [
+   "Vorbereitung",
+   "Ergänze: Ich habe das Ticket im Voraus gekauft (für später).",
+   "표를 미리 사 (　).",
+   [
+    "두었어요",
+    "버렸어요",
+    "보고 싶어요",
+    "면 안 돼요"
+   ],
+   0,
+   "-아/어 두다 bezeichnet eine vorbereitende Handlung."
+  ],
+  [
+   "Bitte um Gefallen",
+   "Ergänze: Meine Freundin hat mir bei der Hausaufgabe geholfen.",
+   "친구가 숙제를 도와(　).",
+   [
+    "줬어요",
+    "봤어요",
+    "버렸어요",
+    "졌어요"
+   ],
+   0,
+   "-아/어 주다 bezeichnet hier eine Handlung zugunsten einer anderen Person."
+  ],
+  [
+   "Wortschatz – Alltag",
+   "Was bedeutet 시간을 내다?",
+   "",
+   [
+    "sich Zeit nehmen",
+    "die Uhr reparieren",
+    "zu spät kommen",
+    "die Zeit vergessen"
+   ],
+   0,
+   "시간을 내다 bedeutet sich Zeit freimachen."
+  ],
+  [
+   "Leseverstehen",
+   "Warum nimmt Ji-su den Bus?",
+   "기차가 너무 늦게 와서 지수는 버스를 타기로 했어요.",
+   [
+    "Der Zug kommt zu spät.",
+    "Der Bus fährt später.",
+    "Der Zug ist zu teuer.",
+    "Sie hat den Bus verpasst."
+   ],
+   0,
+   "-아/어서 nennt hier die Ursache der Entscheidung."
+  ],
+  [
+   "Leseverstehen",
+   "Was ist Min-sus neuer Plan?",
+   "민수는 건강을 위해 매일 아침 산책하기로 했어요.",
+   [
+    "Jeden Morgen spazieren gehen",
+    "Jeden Abend schwimmen",
+    "Mehr schlafen",
+    "Weniger kochen"
+   ],
+   0,
+   "-기로 하다 signalisiert die Entscheidung."
+  ],
+  [
+   "Leseverstehen",
+   "Was sagt der Text über das Restaurant?",
+   "음식은 맛있지만 사람이 많아서 오래 기다려야 해요.",
+   [
+    "Das Essen ist gut, aber man wartet lange.",
+    "Das Essen ist teuer und schlecht.",
+    "Das Restaurant ist leer.",
+    "Man kann sofort essen."
+   ],
+   0,
+   "-지만 markiert den Gegensatz, -아/어서 die Ursache."
+  ],
+  [
+   "Leseverstehen",
+   "Was hat Yuna schon erlebt?",
+   "유나는 일본에는 가 본 적이 있지만 한국에는 아직 가 본 적이 없어요.",
+   [
+    "Sie war in Japan, noch nicht in Korea.",
+    "Sie war in beiden Ländern.",
+    "Sie war nur in Korea.",
+    "Sie war in keinem der beiden Länder."
+   ],
+   0,
+   "가 본 적이 있다/없다 drückt Erfahrung oder fehlende Erfahrung aus."
+  ]
+ ],
+ [
+  [
+   "Indirekte Aussage",
+   "Ergänze: Sie hat gesagt, dass sie gestern angekommen ist.",
+   "어제 도착했(　) 했어요.",
+   [
+    "다고",
+    "자고",
+    "으라고",
+    "느라고"
+   ],
+   0,
+   "-았/었다고 gibt eine vergangene Aussage indirekt wieder."
+  ],
+  [
+   "Indirekter Vorschlag",
+   "Ergänze: Er schlug vor, gemeinsam zu lernen.",
+   "같이 공부하(　) 했어요.",
+   [
+    "자고",
+    "라고",
+    "냐고",
+    "는다고"
+   ],
+   0,
+   "-자고 하다 gibt einen Vorschlag wieder."
+  ],
+  [
+   "Indirekte Aufforderung",
+   "Ergänze: Sie bat mich, die Tür zu schliessen.",
+   "문을 닫(　) 했어요.",
+   [
+    "으라고",
+    "자고",
+    "느냐고",
+    "는다고"
+   ],
+   0,
+   "-(으)라고 gibt eine Aufforderung indirekt wieder."
+  ],
+  [
+   "Unbeabsichtigte Folge",
+   "Ergänze: Weil ich telefonierte, hörte ich die Ansage nicht.",
+   "전화하(　) 안내 방송을 못 들었어요.",
+   [
+    "느라고",
+    "더라도",
+    "자마자",
+    "도록"
+   ],
+   0,
+   "-느라고 erklärt eine negative Folge einer gleichzeitig beanspruchenden Handlung."
+  ],
+  [
+   "Unerwünschte Ursache",
+   "Ergänze: Weil plötzlich ein Unfall geschah, kam ich zu spät.",
+   "갑자기 사고가 나는 (　) 늦었어요.",
+   [
+    "바람에",
+    "덕분에",
+    "대신에",
+    "동안에"
+   ],
+   0,
+   "-는 바람에 bezeichnet oft eine unerwartete Ursache mit negativer Folge."
+  ],
+  [
+   "Positive Ursache",
+   "Ergänze: Dank Ihrer Erklärung habe ich es verstanden.",
+   "설명해 주신 (　) 이해했어요.",
+   [
+    "덕분에",
+    "탓에",
+    "대신에",
+    "바람에"
+   ],
+   0,
+   "덕분에 bezeichnet eine positiv bewertete Ursache."
+  ],
+  [
+   "Vermutung anhand von Anzeichen",
+   "Ergänze: Alle tragen dicke Mäntel. Es scheint kalt zu sein.",
+   "날씨가 추운(　) 봐요.",
+   [
+    "가",
+    "ㄹ",
+    "데",
+    "지"
+   ],
+   0,
+   "-(으)ㄴ가 보다 ist eine Vermutung bei Adjektiven."
+  ],
+  [
+   "Vermutung anhand von Anzeichen",
+   "Ergänze: Das Licht ist aus. Er scheint schon zu schlafen.",
+   "벌써 자(　) 봐요.",
+   [
+    "나",
+    "자",
+    "고",
+    "게"
+   ],
+   0,
+   "-나 보다 bezeichnet eine Vermutung aufgrund von Anzeichen."
+  ],
+  [
+   "Konzession",
+   "Ergänze: Auch wenn es regnet, findet die Veranstaltung statt.",
+   "비가 오(　) 행사는 열릴 거예요.",
+   [
+    "더라도",
+    "느라고",
+    "려고",
+    "자마자"
+   ],
+   0,
+   "-더라도 drückt hier eine hypothetische Einräumung aus."
+  ],
+  [
+   "Bedauern",
+   "Ergänze: Hätte ich doch vorher reserviert!",
+   "미리 예약할 (　) 그랬어요.",
+   [
+    "걸",
+    "수",
+    "만큼",
+    "대로"
+   ],
+   0,
+   "-(으)ㄹ걸 그랬다 drückt Bedauern aus."
+  ],
+  [
+   "Eigene Beobachtung",
+   "Welche Endung berichtet eine direkte persönliche Beobachtung?",
+   "직접 가 보니 사람이 많(　).",
+   [
+    "더라고요",
+    "을까요",
+    "아야 해요",
+    "으면 좋겠어요"
+   ],
+   0,
+   "-더라고요 berichtet eine selbst gemachte Erfahrung."
+  ],
+  [
+   "Unterbrechung",
+   "Ergänze: Auf dem Heimweg traf ich einen Freund.",
+   "집에 가(　) 친구를 만났어요.",
+   [
+    "다가",
+    "도록",
+    "더라도",
+    "려고"
+   ],
+   0,
+   "-다가 bezeichnet einen Wechsel während einer Handlung."
+  ],
+  [
+   "Zweck / Zielzustand",
+   "Ergänze: Damit niemand es vergisst, schreibe es bitte auf.",
+   "아무도 잊지 않(　) 적어 주세요.",
+   [
+    "도록",
+    "느라고",
+    "더라도",
+    "든지"
+   ],
+   0,
+   "-도록 drückt einen angestrebten Zustand aus."
+  ],
+  [
+   "Annahme entgegen der Erwartung",
+   "Ergänze: Ich dachte, heute sei Feiertag, aber das war nicht so.",
+   "오늘이 휴일인 (　) 알았어요.",
+   [
+    "줄",
+    "수",
+    "적",
+    "편"
+   ],
+   0,
+   "-(으)ㄴ 줄 알다 bezeichnet hier die irrige Annahme."
+  ],
+  [
+   "Wahlfreiheit",
+   "Ergänze: Du kannst Tee oder Kaffee wählen, egal welchen.",
+   "차를 마시(　) 커피를 마시든지 마음대로 하세요.",
+   [
+    "든지",
+    "느라고",
+    "자마자",
+    "도록"
+   ],
+   0,
+   "-든지 ... -든지 bezeichnet freie Wahl."
+  ],
+  [
+   "Gegensatz statt Handlung",
+   "Ergänze: Statt auswärts zu essen, kochen wir zu Hause.",
+   "외식하(　) 집에서 요리해요.",
+   [
+    "는 대신에",
+    "는 바람에",
+    "는 김에",
+    "느라고"
+   ],
+   0,
+   "-는 대신에 bezeichnet eine Alternative als Ersatz."
+  ],
+  [
+   "Anlass nutzen",
+   "Ergänze: Da ich ohnehin zum Markt gehe, kaufe ich Obst mit.",
+   "시장에 가는 (　) 과일도 사 올게요.",
+   [
+    "김에",
+    "탓에",
+    "동안",
+    "정도"
+   ],
+   0,
+   "-는 김에 bedeutet eine Gelegenheit gleich mitnutzen."
+  ],
+  [
+   "Abschluss / Bedauern",
+   "Ergänze: Leider habe ich die Datei aus Versehen gelöscht.",
+   "실수로 파일을 지워 (　).",
+   [
+    "버렸어요",
+    "두었어요",
+    "가 봤어요",
+    "주기로 했어요"
+   ],
+   0,
+   "-아/어 버리다 bezeichnet einen vollständigen Abschluss, hier mit Bedauern."
+  ],
+  [
+   "Fortdauer eines Zustands",
+   "Ergänze: Die Tür steht offen.",
+   "문이 열려 (　).",
+   [
+    "있어요",
+    "줘요",
+    "봐요",
+    "버려요"
+   ],
+   0,
+   "-아/어 있다 beschreibt einen bestehenden Ergebniszustand."
+  ],
+  [
+   "Passive Form",
+   "Welche Form ist passiv: Die Tür wird geschlossen bzw. schliesst sich?",
+   "문이 (　).",
+   [
+    "닫혀요",
+    "닫아요",
+    "닫으세요",
+    "닫아 주세요"
+   ],
+   0,
+   "닫히다 ist die passive Form von 닫다."
+  ],
+  [
+   "Veranlassung",
+   "Ergänze: Die Lehrerin lässt die Kinder leise lesen.",
+   "선생님은 아이들에게 조용히 읽(　) 해요.",
+   [
+    "게",
+    "고",
+    "지만",
+    "으러"
+   ],
+   0,
+   "-게 하다 bezeichnet das Veranlassen einer Handlung."
+  ],
+  [
+   "Zunahme",
+   "Ergänze: Je mehr ich übe, desto leichter wird es.",
+   "연습할(　) 쉬워져요.",
+   [
+    "수록",
+    "뿐",
+    "대로",
+    "때"
+   ],
+   0,
+   "-(으)ㄹ수록 zeigt eine proportionale Veränderung."
+  ],
+  [
+   "Voraussetzung",
+   "Ergänze: Erst wenn du dich anmeldest, kannst du teilnehmen.",
+   "신청해(　) 참여할 수 있어요.",
+   [
+    "야",
+    "도",
+    "서도",
+    "보고"
+   ],
+   0,
+   "-아/어야 bezeichnet eine notwendige Voraussetzung."
+  ],
+  [
+   "Entgegen einer Erwartung",
+   "Ergänze: Obwohl der Test leicht aussah, war er ziemlich schwierig.",
+   "시험이 쉬워 보였(　) 꽤 어려웠어요.",
+   [
+    "는데도",
+    "으려고",
+    "느라고",
+    "자마자"
+   ],
+   0,
+   "-는데도 zeigt einen Gegensatz zur Erwartung."
+  ],
+  [
+   "Zeitliche Grenze",
+   "Ergänze: Solange es regnet, bleiben wir hier.",
+   "비가 그치기 (　) 여기 있을게요.",
+   [
+    "전까지",
+    "보다는",
+    "위해서",
+    "만 하면"
+   ],
+   0,
+   "-기 전까지 bedeutet bis unmittelbar vor dem Eintritt eines Ereignisses."
+  ],
+  [
+   "Idiom",
+   "Was bedeutet 손이 크다 bei einer Person, die Essen zubereitet?",
+   "음식을 준비할 때 그 사람은 손이 커요.",
+   [
+    "Sie bereitet grosszügige Mengen zu.",
+    "Sie hat grosse Hände.",
+    "Sie arbeitet langsam.",
+    "Sie mag keine Gäste."
+   ],
+   0,
+   "손이 크다 wird idiomatisch für Grosszügigkeit beim Zubereiten verwendet."
+  ],
+  [
+   "Leseverstehen",
+   "Welche Folge hatte die Verspätung?",
+   "버스가 늦게 오는 바람에 수업에 늦고 말았다.",
+   [
+    "Die Person kam zu spät zum Unterricht.",
+    "Sie konnte früher beginnen.",
+    "Sie musste einen neuen Bus kaufen.",
+    "Der Unterricht fiel aus."
+   ],
+   0,
+   "-는 바람에 nennt eine unerwünschte Ursache, -고 말다 ein eingetretenes Ergebnis."
+  ],
+  [
+   "Leseverstehen",
+   "Was ist die Absicht der Person?",
+   "비용이 좀 들더라도 안전한 방법을 택하려고 한다.",
+   [
+    "Sie bevorzugt Sicherheit trotz Kosten.",
+    "Sie sucht nur den billigsten Weg.",
+    "Sie lehnt alle Methoden ab.",
+    "Sie spart ohne Rücksicht auf Sicherheit."
+   ],
+   0,
+   "-더라도 räumt Kosten als mögliche Hürde ein."
+  ],
+  [
+   "Leseverstehen",
+   "Was legt die Aussage nahe?",
+   "예전에는 한국어로 전화하기가 어려웠는데 이제는 자연스럽게 할 수 있게 됐다.",
+   [
+    "Die Fähigkeit hat sich verbessert.",
+    "Die Person kann nicht mehr telefonieren.",
+    "Sie hört auf Koreanisch zu lernen.",
+    "Sie hat Koreanisch vergessen."
+   ],
+   0,
+   "-게 됐다 markiert den Übergang zu einer neuen Fähigkeit."
+  ],
+  [
+   "Leseverstehen",
+   "Was ist die Hauptaussage?",
+   "시간이 부족한 만큼 가장 중요한 일부터 처리하는 것이 좋겠다.",
+   [
+    "Man sollte die wichtigsten Aufgaben zuerst erledigen.",
+    "Man sollte alles gleichzeitig machen.",
+    "Es steht zu viel Zeit zur Verfügung.",
+    "Man sollte unwichtige Aufgaben zuerst erledigen."
+   ],
+   0,
+   "-(으)ㄴ 만큼 begründet eine entsprechende Schlussfolgerung."
+  ]
+ ],
+ [
+  [
+   "Formelle Einschränkung",
+   "Ergänze: Die Regelung gilt nur für Personen, die die Bedingungen erfüllen.",
+   "해당 조건을 충족하는 사람에 (　) 이 제도가 적용된다.",
+   [
+    "한해",
+    "비해",
+    "따라",
+    "앞서"
+   ],
+   0,
+   "-에 한해 begrenzt die Geltung auf eine bestimmte Gruppe."
+  ],
+  [
+   "Formelle Folgerung",
+   "Ergänze: Angesichts der steigenden Nachfrage sind zusätzliche Investitionen erforderlich.",
+   "수요가 증가하는 (　) 추가 투자가 필요하다.",
+   [
+    "만큼",
+    "김에",
+    "척",
+    "채"
+   ],
+   0,
+   "-는 만큼 leitet aus dem Sachverhalt eine entsprechende Folgerung ab."
+  ],
+  [
+   "Formeller Zusatz",
+   "Ergänze: Die Massnahme ist nicht nur teuer, sondern auch schwer umzusetzen.",
+   "비용이 많이 들(　) 실행하기도 어렵다.",
+   [
+    "뿐만 아니라",
+    "기만 하면",
+    "는 대신에",
+    "수록"
+   ],
+   0,
+   "-(으)ㄹ 뿐만 아니라 fügt einen weiteren Aspekt hinzu."
+  ],
+  [
+   "Formelle Konzession",
+   "Ergänze: Auch wenn der Plan unrealistisch erscheint, darf man ihn nicht ungeprüft verwerfen.",
+   "계획이 비현실적으로 보일(　) 검토 없이 폐기해서는 안 된다.",
+   [
+    "지라도",
+    "수록",
+    "김에",
+    "대로"
+   ],
+   0,
+   "-(으)ㄹ지라도 formuliert eine hypothetische Einräumung."
+  ],
+  [
+   "Nachdrückliche Verneinung",
+   "Ergänze: Von einer Verbesserung kann keine Rede sein; die Lage ist sogar schlechter geworden.",
+   "상황이 나아지기는(　) 오히려 더 악화되었다.",
+   [
+    "커녕",
+    "마련이고",
+    "십상이고",
+    "나름이고"
+   ],
+   0,
+   "-기는커녕 verneint eine Erwartung und betont das Gegenteil."
+  ],
+  [
+   "Erst nach Voraussetzung",
+   "Ergänze: Erst nach gründlicher Prüfung wurde die Entscheidung getroffen.",
+   "충분히 검토하고(　) 결정을 내렸다.",
+   [
+    "서야",
+    "자마자",
+    "도",
+    "는 동안"
+   ],
+   0,
+   "-고서야 hebt die Erfüllung einer Voraussetzung hervor."
+  ],
+  [
+   "Vorbeugende Absicht",
+   "Ergänze: Um Missverständnissen vorzubeugen, wird der Ablauf vorher erläutert.",
+   "오해가 생기지 않(　) 절차를 미리 설명한다.",
+   [
+    "도록",
+    "느라고",
+    "더라도",
+    "든지"
+   ],
+   0,
+   "-도록 drückt den angestrebten Zustand aus."
+  ],
+  [
+   "Unvermeidlichkeit",
+   "Ergänze: Ohne ausreichende Daten kann man die Bewertung zwangsläufig nur verschieben.",
+   "자료가 부족하면 평가를 미룰 (　) 없다.",
+   [
+    "수밖에",
+    "줄",
+    "리",
+    "뿐"
+   ],
+   0,
+   "-(으)ㄹ 수밖에 없다 drückt Unvermeidlichkeit aus."
+  ],
+  [
+   "Erwartbare Entwicklung",
+   "Ergänze: Unklare Regeln führen erfahrungsgemäss leicht zu Missverständnissen.",
+   "규칙이 모호하면 오해가 생기기 (　)이다.",
+   [
+    "십상",
+    "나름",
+    "전",
+    "때문"
+   ],
+   0,
+   "-기 십상이다 bedeutet leicht bzw. sehr wahrscheinlich eintreten, meist negativ."
+  ],
+  [
+   "Allgemeine Gesetzmässigkeit",
+   "Ergänze: Fehler passieren nun einmal, wenn man etwas Neues lernt.",
+   "새로운 것을 배우다 보면 실수하기 (　)이다.",
+   [
+    "마련",
+    "나름",
+    "위함",
+    "반면"
+   ],
+   0,
+   "-기 마련이다 bezeichnet einen natürlichen oder erwartbaren Verlauf."
+  ],
+  [
+   "Formeller Gegensatz",
+   "Ergänze: Während die Kosten sinken, steigt der Verwaltungsaufwand.",
+   "비용이 줄어드는 (　) 행정 부담은 늘었다.",
+   [
+    "반면에",
+    "김에",
+    "대로",
+    "탓에"
+   ],
+   0,
+   "-는 반면에 stellt gegensätzliche Entwicklungen gegenüber."
+  ],
+  [
+   "Unabhängigkeit",
+   "Ergänze: Die Ergebnisse müssen unabhängig von der Methode überprüft werden.",
+   "연구 방법에 (　) 결과를 검증해야 한다.",
+   [
+    "관계없이",
+    "따라서",
+    "비해서",
+    "앞서"
+   ],
+   0,
+   "-에 관계없이 bedeutet unabhängig von."
+  ],
+  [
+   "Vor Beginn",
+   "Ergänze: Vor der Umsetzung muss die öffentliche Meinung eingeholt werden.",
+   "정책 시행에 (　) 국민의 의견을 수렴해야 한다.",
+   [
+    "앞서",
+    "따라",
+    "비해",
+    "한해"
+   ],
+   0,
+   "-에 앞서 bezeichnet etwas, das zuerst stattfinden soll."
+  ],
+  [
+   "Formeller Massstab",
+   "Ergänze: Die Bewertung muss auf Grundlage der vorgegebenen Kriterien erfolgen.",
+   "정해진 기준에 (　) 평가해야 한다.",
+   [
+    "따라",
+    "앞서",
+    "비해",
+    "관계없이"
+   ],
+   0,
+   "-에 따라 bezeichnet hier den verbindlichen Massstab."
+  ],
+  [
+   "Abhängigkeit",
+   "Ergänze: Die Bedeutung kann sich je nach Kontext ändern.",
+   "문맥에 (　) 의미가 달라질 수 있다.",
+   [
+    "따라",
+    "앞서",
+    "한해",
+    "불구하고"
+   ],
+   0,
+   "-에 따라 bezeichnet eine Abhängigkeit."
+  ],
+  [
+   "Kausale Zuschreibung",
+   "Ergänze: Wegen ungenügender Vorbereitung scheiterte der Versuch.",
+   "준비가 부족한 (　) 시도가 실패했다.",
+   [
+    "탓에",
+    "덕분에",
+    "대신에",
+    "반면에"
+   ],
+   0,
+   "탓에 bezeichnet eine negativ bewertete Ursache."
+  ],
+  [
+   "Einräumung trotz Tatsache",
+   "Ergänze: Trotz vieler Einwände wurde das Vorhaben in der Versammlung angenommen.",
+   "많은 반대에도 (　) 계획이 회의에서 통과되었다.",
+   [
+    "불구하고",
+    "비해",
+    "따라",
+    "앞서"
+   ],
+   0,
+   "-에도 불구하고 räumt eine entgegenstehende Tatsache ein."
+  ],
+  [
+   "Formelle Hervorhebung",
+   "Ergänze: Gerade die Transparenz ist die wichtigste Voraussetzung für Vertrauen.",
+   "투명성(　) 신뢰를 얻기 위한 가장 중요한 조건이다.",
+   [
+    "이야말로",
+    "조차",
+    "마저",
+    "밖에"
+   ],
+   0,
+   "-(이)야말로 hebt das betreffende Element besonders hervor."
+  ],
+  [
+   "Minimale Voraussetzung",
+   "Ergänze: Ohne auch nur grundlegende Angaben kann man keine Entscheidung treffen.",
+   "기본적인 정보(　) 없으면 결정을 내릴 수 없다.",
+   [
+    "조차",
+    "만큼",
+    "대로",
+    "부터"
+   ],
+   0,
+   "조차 betont, dass sogar das Mindeste fehlt."
+  ],
+  [
+   "Annahme / Irrealis",
+   "Ergänze: Wäre der Vertrag rechtzeitig geprüft worden, wäre das Problem nicht entstanden.",
+   "계약서를 제때 검토했더라면 문제가 생기지 (　).",
+   [
+    "않았을 것이다",
+    "않는 중이다",
+    "않기 마련이다",
+    "않도록 하라"
+   ],
+   0,
+   "-았/었더라면 und -(으)ㄹ 것이다 formulieren hier eine nicht verwirklichte Bedingung und Folge."
+  ],
+  [
+   "Formelle Absicht",
+   "Ergänze: Um die Effizienz zu verbessern, wollen wir das Verfahren vereinfachen.",
+   "효율성을 높이고(　) 절차를 간소화하려 한다.",
+   [
+    "자",
+    "서야",
+    "느라고",
+    "더라도"
+   ],
+   0,
+   "-고자 ist eine formelle Zweck- oder Absichtsform."
+  ],
+  [
+   "Diskurskonnektor",
+   "Welcher Ausdruck bezeichnet eine Schlussfolgerung aus dem vorherigen Satz?",
+   "자료가 충분하지 않다. (　) 결론을 유보해야 한다.",
+   [
+    "따라서",
+    "반면에",
+    "그럼에도",
+    "오히려"
+   ],
+   0,
+   "따라서 signalisiert eine logische Folgerung."
+  ],
+  [
+   "Diskurskonnektor",
+   "Welcher Ausdruck kennzeichnet einen Gegensatz zur Erwartung?",
+   "지원은 충분했다. (　) 목표를 달성하지 못했다.",
+   [
+    "그럼에도",
+    "따라서",
+    "즉",
+    "예컨대"
+   ],
+   0,
+   "그럼에도 bezeichnet eine entgegen der Erwartung eingetretene Folge."
+  ],
+  [
+   "Umformulierung",
+   "Welcher Ausdruck leitet eine Erläuterung mit anderen Worten ein?",
+   "접근성을 개선해야 한다. (　) 누구나 쉽게 이용할 수 있어야 한다.",
+   [
+    "다시 말해",
+    "그럼에도",
+    "한편",
+    "예컨대"
+   ],
+   0,
+   "다시 말해 leitet eine Umformulierung oder Erläuterung ein."
+  ],
+  [
+   "Idiomatische Bedeutung",
+   "Was bedeutet 눈이 높다 in diesem Zusammenhang?",
+   "그 사람은 물건을 고를 때 눈이 높다.",
+   [
+    "Die Person hat hohe Ansprüche.",
+    "Die Person ist besonders gross.",
+    "Die Person sieht schlecht.",
+    "Die Person kauft alles unterschiedslos."
+   ],
+   0,
+   "눈이 높다 bedeutet hohe Erwartungen oder Ansprüche haben."
+  ],
+  [
+   "Idiomatische Bedeutung",
+   "Was bedeutet 귀가 얇다?",
+   "그는 남의 말에 쉽게 넘어가는 편이라 귀가 얇다고 한다.",
+   [
+    "Er lässt sich leicht beeinflussen.",
+    "Er hört besonders gut.",
+    "Er erzählt immer Geheimnisse.",
+    "Er hört anderen nie zu."
+   ],
+   0,
+   "귀가 얇다 bezeichnet eine Person, die sich leicht von Äusserungen anderer beeinflussen lässt."
+  ],
+  [
+   "Leseverstehen – Schlussfolgerung",
+   "Welche Schlussfolgerung entspricht dem Text?",
+   "기술의 발전은 편리함을 제공하지만 정보 격차를 심화시킬 수 있다. 이에 따라 교육 기회를 확대할 필요가 있다.",
+   [
+    "Breitere Bildungsangebote können der digitalen Kluft begegnen.",
+    "Technischer Fortschritt beseitigt jede Ungleichheit.",
+    "Bildung verursacht die Informationskluft.",
+    "Technologie sollte vollständig verboten werden."
+   ],
+   0,
+   "Der Text verknüpft Nutzen und Risiko mit dem Bedarf an Bildungsangeboten."
+  ],
+  [
+   "Leseverstehen – Argumentation",
+   "Was wird kritisiert?",
+   "단기적인 성과에만 집착할 경우 장기적인 신뢰를 잃을 우려가 있다. 따라서 평가 기준의 재검토가 요구된다.",
+   [
+    "Eine ausschliesslich kurzfristige Erfolgsausrichtung.",
+    "Die Einführung langfristiger Ziele.",
+    "Die Existenz unterschiedlicher Bewertungskriterien.",
+    "Zu viel langfristiges Vertrauen."
+   ],
+   0,
+   "Der Text warnt vor dem Verlust langfristigen Vertrauens durch kurzfristige Ziele."
+  ],
+  [
+   "Leseverstehen – Einschränkung",
+   "Was folgt aus dem Text?",
+   "표본의 규모가 작다는 점을 고려하면 이번 결과를 전체 집단에 일반화하기는 어렵다.",
+   [
+    "Die Ergebnisse sind nur bedingt verallgemeinerbar.",
+    "Alle Ergebnisse sind erwiesenermassen falsch.",
+    "Die Stichprobe war zu gross.",
+    "Die Ergebnisse gelten uneingeschränkt für alle."
+   ],
+   0,
+   "Die geringe Stichprobengrösse begrenzt die Übertragbarkeit."
+  ],
+  [
+   "Leseverstehen – Haltung",
+   "Welche Haltung nimmt die Autorin ein?",
+   "새로운 제도의 취지에는 공감하지만 구체적인 운영 방안이 마련되기 전까지 그 효과를 단정할 수 없다.",
+   [
+    "Sie stimmt dem Anliegen zu, bleibt aber bei der Wirkung vorsichtig.",
+    "Sie lehnt das Anliegen grundsätzlich ab.",
+    "Sie hält den Erfolg bereits für erwiesen.",
+    "Sie fordert die sofortige Abschaffung."
+   ],
+   0,
+   "공감하지만 stellt Zustimmung und Zurückhaltung gegenüber; 단정할 수 없다 bedeutet nicht abschliessend beurteilen können."
+  ]
+ ]
+];
+additionalBlocks.forEach((extra,i)=>blocks[i].push(...extra));
+const questionBank = blocks.flatMap((block,i)=>block.map(([topic,prompt,sentence,options,correct,explanation],j)=>({id:i*40+j+1,level:levels[i],topic,prompt,sentence,options,correct,explanation})));
+if(typeof module!=="undefined")module.exports={levels,questionBank};
+
+</script><script>
+"use strict";
+const app=document.getElementById("app");
+let questions=[],current=0,answers=[],started=0,ended=0,ticker=null,filter="wrong";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function elapsed(){return Math.max(0,Math.floor(((ended||Date.now())-started)/1000))}
+function fmt(sec){return String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0")}
+function stop(){clearInterval(ticker);ticker=null}
+function focusTop(){window.scrollTo(0,0);const h=app.querySelector("h1,h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+function home(){stop();app.innerHTML=`<section class="hero"><div class="hero-copy"><div class="eyebrow">한국어 · A1–C1</div><h1>Wie gut ist dein Koreanisch?</h1><p>Entdecke, auf welcher Lernstufe du stehst und welche Grammatik und Ausdrücke du noch üben kannst.</p><button class="primary" id="start">Test starten</button></div><div class="glyph-art" aria-hidden="true"><div class="tiles" lang="ko"><div class="tile">한</div><div class="tile">국</div><div class="tile">어</div><div class="tile">✦</div></div></div></section><section class="metrics" aria-label="Testinformationen"><div class="metric"><strong>50</strong><span>Fragen</span></div><div class="metric"><strong>A1–C1</strong><span>5 Lernstufen</span></div><div class="metric"><strong>Ohne</strong><span>Zeitlimit</span></div></section><section class="panel"><h2>So funktioniert der Test</h2><div class="level-track">${levels.map(l=>`<div class="level-chip"><b>${l}</b><small>10 Fragen</small></div>`).join("")}</div><p class="note">Bei jedem Start werden aus 200 Aufgaben zufällig 10 Fragen pro Stufe ausgewählt (insgesamt 50). Auch die Antwortoptionen werden neu gemischt. Wähle pro Frage eine Antwort. Wenn du unsicher bist, wähle «Ich weiss es nicht». Deine Lösungen, Lernempfehlungen und Bearbeitungszeit siehst du am Ende.</p><p class="note">Dieser Test prüft ausgewählte Grammatik, Wortschatz und Leseverständnis. Er ist eine unverbindliche Selbsteinschätzung und ersetzt keine offizielle Sprachprüfung; Hörverstehen, Sprechen und freies Schreiben werden nicht bewertet.</p></section>`;
+document.getElementById("start").onclick=start}
+function shuffle(items){const list=[...items];for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list}
+function makeTest(bank){return levels.flatMap(level=>shuffle(bank.filter(q=>q.level===level)).slice(0,10).map(q=>{const order=shuffle(q.options.map((_,i)=>i));return {...q,options:order.map(i=>q.options[i]),correct:order.indexOf(q.correct)}}))}
+function start(){questions=makeTest(questionBank);current=0;answers=Array(questions.length).fill(null);started=Date.now();ended=0;filter="wrong";renderQuestion();stop();ticker=setInterval(()=>{const t=document.getElementById("time");if(t)t.textContent=fmt(elapsed())},1000);focusTop()}
+function renderQuestion(){const q=questions[current],a=answers[current],answered=answers.filter(x=>x!==null).length;app.innerHTML=`<section class="lesson"><div class="test-top"><span>Frage ${current+1} von 50 · ${answered} beantwortet</span><span class="clock"><span aria-hidden="true">◷</span><span id="time">${fmt(elapsed())}</span></span></div><div class="progress" role="progressbar" aria-label="Beantwortete Fragen" aria-valuemin="0" aria-valuemax="50" aria-valuenow="${answered}"><div style="width:${answered/50*100}%"></div></div><div class="steps">${levels.map((l,i)=>`<div class="step ${i===Math.floor(current/10)?"active":answers.slice(i*10,i*10+10).every(x=>x!==null)?"done":""}">${l}</div>`).join("")}</div><section class="qpanel"><span class="badge">${q.level} · ${esc(q.topic)}</span><h1 class="prompt">${esc(q.prompt)}</h1>${q.sentence?`<div class="sentence" lang="ko">${esc(q.sentence)}</div>`:""}<div class="options" role="group" aria-label="Antwortmöglichkeiten">${q.options.map((o,i)=>`<button class="option ${a===i?"selected":""}" data-answer="${i}" aria-pressed="${a===i}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span></button>`).join("")}<button class="option unknown ${a===-1?"selected":""}" data-answer="-1" aria-pressed="${a===-1}"><span class="letter">?</span>Ich weiss es nicht</button></div><div class="controls"><button class="secondary" id="back" ${current===0?"disabled":""}>Zurück</button><button class="primary" id="next" ${a===null?"disabled":""}>${current===49?"Test auswerten":"Weiter"}</button></div></section></section>`;
+app.querySelectorAll("[data-answer]").forEach(b=>b.onclick=()=>{answers[current]=Number(b.dataset.answer);renderQuestion();app.querySelector(`[data-answer="${answers[current]}"]`).focus()});document.getElementById("back").onclick=()=>{if(current>0){current--;renderQuestion();focusTop()}};document.getElementById("next").onclick=()=>{if(answers[current]===null)return;if(current===49){ended=Date.now();stop();renderResults();focusTop()}else{current++;renderQuestion();focusTop()}}}
+function evaluate(qs,ans){const scores=levels.map(l=>qs.filter((q,i)=>q.level===l&&ans[i]===q.correct).length);let highest=-1;for(let i=0;i<scores.length;i++){if(scores[i]>=7)highest=i;else break}return {scores,highest,total:scores.reduce((a,b)=>a+b,0),unknown:ans.filter(a=>a===-1).length,missed:qs.filter((q,i)=>ans[i]!==q.correct)}}
+function renderResults(){const r=evaluate(questions,answers),next=levels[r.highest+1],label=r.highest<0?"A1-Grundlagen":r.highest===4?"C1-Bereich":levels[r.highest]+" gefestigt";const priority=r.missed.slice().sort((a,b)=>levels.indexOf(a.level)-levels.indexOf(b.level));const topics=[...new Map(priority.map(q=>[q.level+" · "+q.topic,q])).values()];app.innerHTML=`<section class="result-hero"><div class="eyebrow">Dein Testergebnis · 결과</div><h1 class="level-result">${label}</h1><p>${r.highest<0?"Beginne mit den Grundlagen von A1.":next?"Empfohlener nächster Lernschritt: "+next+".":"Du hast alle Stufen in diesem Test gut bewältigt."} Die Einstufung ist eine Orientierung für dein weiteres Lernen.</p></section><div class="metrics"><div class="metric"><strong>${r.total}/50</strong><span>Richtige Antworten</span></div><div class="metric"><strong>${r.total*2}%</strong><span>Gesamtpunktzahl</span></div><div class="metric"><strong>${fmt(elapsed())}</strong><span>Bearbeitungszeit</span></div></div><div class="result-grid"><section class="panel"><h2>Ergebnis pro Stufe</h2>${r.scores.map((s,i)=>`<div class="bar-row"><b>${levels[i]}</b><div class="bar"><div style="width:${s*10}%"></div></div><span>${s}/10 · ${s*10}%</span></div>`).join("")}<p class="note">Regel: Eine Stufe zählt als gefestigt, wenn mindestens 7 von 10 Fragen dieser und aller darunterliegenden Stufen richtig sind. «Ich weiss es nicht» zählt als nicht richtig (${r.unknown}×).</p></section><section class="panel"><h2>Das solltest du noch üben</h2><p class="note">Beginne mit den Themen der niedrigsten Stufe, bei der du Fehler gemacht hast.</p><div class="topic-list">${topics.length?topics.map(q=>`<span class="topic">${esc(q.level+" · "+q.topic)}</span>`).join(""):"<p>Keine Fehler – sehr gut!</p>"}</div></section></div><section class="panel review"><h2>Antworten & Erklärungen</h2><div class="filters"><button class="secondary ${filter==="wrong"?"active":""}" data-filter="wrong">Nicht richtig (${50-r.total})</button><button class="secondary ${filter==="all"?"active":""}" data-filter="all">Alle 50 Fragen</button></div><div id="reviewItems"></div></section><p class="note">Kein offizielles CEFR- oder TOPIK-Zertifikat. Hörverstehen, Sprechen und freies Schreiben wurden nicht getestet.</p><div class="actions"><button class="secondary" id="print">Ergebnis drucken</button><button class="primary" id="restart">Test wiederholen</button></div>`;renderReview();app.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;app.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x.dataset.filter===filter));renderReview()});document.getElementById("print").onclick=()=>window.print();document.getElementById("restart").onclick=()=>{home();focusTop()}}
+function renderReview(){const html=questions.map((q,i)=>{const a=answers[i],ok=a===q.correct;if(filter==="wrong"&&ok)return "";return `<article class="review-item"><h3>${i+1}. ${q.level} · ${esc(q.topic)}</h3><p>${esc(q.prompt)}</p>${q.sentence?`<p class="review-sentence" lang="ko">${esc(q.sentence)}</p>`:""}<p class="${ok?"good":"bad"}">Deine Antwort: ${a===-1?"Ich weiss es nicht":esc(q.options[a]??"Nicht beantwortet")}</p>${ok?"":`<p class="good">Richtige Antwort: ${esc(q.options[q.correct])}</p>`}<p>${esc(q.explanation)}</p></article>`}).join("");document.getElementById("reviewItems").innerHTML=html||"<p>Alle Fragen wurden richtig beantwortet.</p>"}
+home();
+
+</script>
 </body></html>
